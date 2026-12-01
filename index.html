@@ -1,139 +1,205 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  
-  <meta charset='utf-8'>
-  <meta name="viewport" content="width=device-width, initial-scale=1" id="desktopViewport" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Levita Magnetics Chile</title>
+  <meta name="description" content="Levita Magnetics Chile. Ayudando a más pacientes a tener acceso a mejores cirugías.">
 
-  <!-- Latest compiled and minified CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Levita Magnetics Chile">
+  <meta property="og:description" content="Ayudando a más pacientes a tener acceso a mejores cirugías.">
+  <meta property="og:url" content="https://levitachile.cl/">
+  <meta property="og:image" content="https://levitachile.cl/resources/PHOTO-2023-12-15-14-23-37.jpg">
+  <meta property="og:locale" content="es_CL">
 
-  <!-- Latest compiled JavaScript -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="icon" href="resources/levita-mark-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="resources/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="resources/style.css">
-
-  <link rel="icon" href="resources/levita-logo-crop.svg" type="image/svg"/>
-  <link rel="shortcut icon" href="resources/levita-logo-crop.svg" type="image/svg"/>
-  <link rel="apple-touch-icon" href="resources/levita-logo-crop.svg" type="image/svg"/>
-
+  <script src="resources/site.js" defer></script>
 </head>
 
 <body>
-<div id="main">
-  <div id="Inicio">
-    <div class ="seccion-logo">
-      <div class="logo text-center">
-        <img src="resources/levita-logo 2023.svg" alt="levita-logo"
-        fetchpriority="high" height="95" width="293">
-      </div>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <a href="#Inicio" aria-label="Levita Magnetics Chile, ir al inicio">
+        <img class="nav-logo-img logo-on-dark" src="resources/levita-logo-white.png" alt="" width="117" height="44">
+        <img class="nav-logo-img logo-on-light" src="resources/levita-logo-color.png" alt="" width="117" height="44">
+      </a>
     </div>
 
-    <div class="d-flex align-items-center justify-content-center fs-5">
-      <div class="nav-hover-main">
-        <a href="#Inicio" class="text-decoration-none link-dark" aria-current="page">Inicio</a>
-      </div>
+    <nav class="nav-links" id="navLinks" aria-label="Principal">
+      <div class="nav-item"><a href="#Inicio" class="active" aria-current="page">Inicio</a></div>
+      <div class="nav-item"><a href="#sobreLevita">Sobre</a></div>
+      <div class="nav-item"><a href="#projectosAdjudicados">Proyectos adjudicados</a></div>
+      <div class="nav-item"><a href="#contactar">Contacto</a></div>
+    </nav>
 
-      <div class="nav-hover-secondary">
-        <a href="#sobreLevita" class="text-decoration-none link-dark" >Sobre</a>
-      </div>
-
-      <div class="nav-hover-secondary">
-        <a href="#projectosAdjudicados" class="text-decoration-none link-dark" >Proyectos adjudicados</a>
-      </div>
-      <div class="nav-hover-secondary">
-        <a href="#contactar" class="text-decoration-none link-dark" >Contacto</a>
-      </div>
-
-    </div>  
-  </div>
-
-  <div class="titulo text-center">
-    <h1>Levita Magnetics Chile</h1>
-    <p>Ayudando a más pacientes a tener acceso a mejores cirugías</p>
-  </div>
-
-  <div id="closeup" class="text-center">
-    <img src="resources/PHOTO-2023-12-15-14-23-37.jpg" alt="levita-closeup" fetchpriority="high" class="img-closeup">
-  </div>
-
-  <br>
-  <br>
-  <br>
-
-  <div id="sobreLevita" class="container container-sobre">
-    <h1>Sobre Levita®</h1>
-    <p>Con sede en Silicon Valley, Levita Magnetics fue fundada por el innovador y cirujano Dr. Alberto 
-      Rodríguez-Navarro. Nuestro equipo de médicos e ingenieros son pioneros en la industria médica, 
-      transformando la atención quirúrgica para todos los pacientes.</p>
-    <p>Desarrollamos la primera y única plataforma de Magnetic Surgery®, mejorando los resultados quirúrgico 
-       para los pacientes. Ahora estamos lanzando la plataforma de Magnetic Assisted Robotic Surgery (MARS™), 
-       diseñada para ofrecer los beneficios clínicos de la Cirugía Magnética con ventajas adicionales para los cirujanos y hospitales.</p>
-    <p>¿Listo para unirte a nuestra misión?</p>
-  </div>
-
-  <br>
-  <br>
-
-  <div id="projectosAdjudicados" class="container-fluid row no-pad">
-    <div id="imagenProyectos" class="w-50 no-pad">
-      <img src="resources/Robot_Levita.jpeg" alt="Robot_Levita.jpeg" class="img-full">
+    <div class="nav-actions">
+      <a class="btn btn-cta btn-sm" href="https://www.levita.com/" target="_blank" rel="noopener">
+        <span><span class="btn-label-long">Visitar </span>levita.com</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+        <span class="sr-only">(se abre en una pestaña nueva)</span>
+      </a>
+      <button class="nav-burger" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
     </div>
+  </div>
+</header>
 
-    <div id="textoProyectos" class="col-4 left-pad-10 align-self-center">
-        <h1>Proyectos adjudicados</h1>
-        <ul>
-          <li>
-            Alta tecnología 23IAT-246202 <br>
-            <a href="resources/Transparencia 23IAT-246202.pdf" class="link-dark">Documentos de interés</a>
+<main id="main" tabindex="-1">
+
+  <section class="hero" id="Inicio">
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1 class="headline">Levita Magnetics Chile</h1>
+        <p class="subheadline">Ayudando a más pacientes a tener acceso a mejores cirugías</p>
+        <div class="hero-buttons">
+          <a class="btn btn-cta" href="#sobreLevita">
+            Sobre Levita
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-text" href="#contactar">Contacto</a>
+        </div>
+        <p class="hero-official">
+          Visita nuestra página oficial en
+          <a class="official-link" href="https://www.levita.com/" target="_blank" rel="noopener">www.levita.com<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg><span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobreLevita" class="sec sec-tint">
+    <div class="sec-inner split">
+      <h2 class="sec-title">Sobre Levita®</h2>
+      <div class="prose">
+        <p>Con sede en Silicon Valley, Levita Magnetics fue fundada por el innovador y cirujano Dr. Alberto
+          Rodríguez-Navarro. Nuestro equipo de médicos e ingenieros son pioneros en la industria médica,
+          transformando la atención quirúrgica para todos los pacientes.</p>
+        <p>Desarrollamos la primera y única plataforma de Magnetic Surgery®, mejorando los resultados quirúrgico
+          para los pacientes. Ahora estamos lanzando la plataforma de Magnetic Assisted Robotic Surgery (MARS™),
+          diseñada para ofrecer los beneficios clínicos de la Cirugía Magnética con ventajas adicionales para los cirujanos y hospitales.</p>
+        <p class="prose-close">¿Listo para unirte a nuestra misión?</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projectosAdjudicados" class="sec">
+    <div class="sec-inner media-split">
+      <figure class="media">
+        <img src="resources/Robot_Levita.jpeg" alt="Plataforma robótica de Levita Magnetics sobre un simulador quirúrgico"
+          width="1600" height="1200" loading="lazy">
+      </figure>
+
+      <div>
+        <h2 class="sec-title">Proyectos adjudicados</h2>
+        <ul class="doc-list">
+          <li class="doc-row">
+            <h3>Alta tecnología 23IAT-246202</h3>
+            <a class="btn btn-ghost-lt" href="proyectos.html#23IAT-246202">
+              Documentos de interés
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
           </li>
-          <br>
-          <li>
-            Alta tecnología 24IAT-270505 <br>
-            <a href="resources/Transparencia 24IAT-270505.pdf" class="link-dark">Documentos de interés</a>
+          <li class="doc-row">
+            <h3>Alta tecnología 24IAT-270505</h3>
+            <a class="btn btn-ghost-lt" href="proyectos.html#24IAT-270505">
+              Documentos de interés
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </li>
+          <li class="doc-row">
+            <h3>Información de Transparencia</h3>
+            <a class="btn btn-ghost-lt" href="transparencia.html">
+              Documentos de interés
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
           </li>
         </ul>
-        <h4>Información de Transparencia</h4>
-        <a href="transparencia.html" class="link-dark">Documentos de interés</a>
+        <img class="corfo-logo" src="resources/corfo.305b6a1d.png" alt="CORFO" width="600" height="220" loading="lazy">
+      </div>
     </div>
-      
-    <div class="col-2 right-pad-5 align-self-end">
-      <img src="resources/corfo.305b6a1d.png" alt="corfo.png" class="img-full">
+  </section>
+
+  <section id="contactar" class="sec sec-tint">
+    <div class="sec-inner media-split flip">
+      <figure class="media">
+        <img src="resources/PHOTO-2023-12-15-14-25-14.jpg" alt="Cirugía laparoscópica asistida con instrumental magnético de Levita"
+          width="1600" height="900" loading="lazy">
+      </figure>
+
+      <div>
+        <h2 class="sec-title">Contactar</h2>
+        <p class="contact-address">
+          Los Conquistadores 1700, Oficina 14A<br>
+          Providencia, Región Metropolitana, Chile
+        </p>
+        <div class="contact-blocks">
+          <div class="sidebar-block">
+            <h3 class="sidebar-title">Consultas generales</h3>
+            <a class="sidebar-link" href="mailto:oficinachile@levita.com?subject=Contacto%20Web">oficinachile@levita.com</a>
+          </div>
+          <div class="sidebar-block">
+            <h3 class="sidebar-title">Oportunidades laborales</h3>
+            <a class="sidebar-link" href="mailto:talent@levita.com?subject=Contacto%20Web">talent@levita.com</a>
+          </div>
+        </div>
+      </div>
     </div>
-  </div>
+  </section>
 
-  <br>
-  <br>
-
-  <div id="contactar" class="container-fluid container-info row">
-    <div id="textoContactar" class="col align-self-center text-center w-50 no-pad">
-      <h1>Contactar</h1>
-      <p>
-        Los Conquistadores 1700, Oficina 14A <br>
-        Providencia, Región Metropolitana, Chile
-      </p>
-      <p>
-        Consultas generales<br/>
-        <a href="mailto:oficinachile@levita.com?subject=Contacto Web" class="link-dark">oficinachile@levita.com</a>
-      </p>
-      <p>
-        Oportunidades laborales<br/>
-        <a href="mailto:talent@levita.com?subject=Contacto Web" class="link-dark">talent@levita.com</a>
-      </p>
+  <section class="section-cta" aria-labelledby="globalTitle">
+    <div class="cta-container">
+      <img class="cta-mark" src="resources/levita-mark-192.png" alt="" width="56" height="58" loading="lazy">
+      <span class="cta-eyebrow">Levita Magnetics</span>
+      <h2 class="cta-headline" id="globalTitle">
+        Visita nuestra página oficial en
+        <a class="official-link" href="https://www.levita.com/" target="_blank" rel="noopener">www.levita.com<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg><span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+      </h2>
     </div>
+  </section>
 
-    <div id="imagenContactar" class="col no-pad w-50">
-      <img src="resources/PHOTO-2023-12-15-14-25-14.jpg" alt="cirugia.jpeg" class="img-full">
+</main>
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img class="footer-logo" src="resources/levita-logo-white.png" alt="Levita Magnetics" width="107" height="40" loading="lazy">
+        <p class="footer-desc">Ayudando a más pacientes a tener acceso a mejores cirugías.</p>
+      </div>
+      <div class="footer-links-grid">
+        <nav class="footer-column" aria-label="Secciones">
+          <span class="footer-col-title">Levita Chile</span>
+          <a href="#Inicio">Inicio</a>
+          <a href="#sobreLevita">Sobre</a>
+          <a href="#projectosAdjudicados">Proyectos adjudicados</a>
+          <a href="transparencia.html">Información de Transparencia</a>
+        </nav>
+        <div class="footer-column">
+          <span class="footer-col-title">Contacto</span>
+          <a href="mailto:oficinachile@levita.com?subject=Contacto%20Web">oficinachile@levita.com</a>
+          <a href="mailto:talent@levita.com?subject=Contacto%20Web">talent@levita.com</a>
+        </div>
+        <div class="footer-column">
+          <span class="footer-col-title">Levita Magnetics</span>
+          <a href="https://www.levita.com/" target="_blank" rel="noopener">levita.com<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg><span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+        </div>
+      </div>
     </div>
-  </div>
-
-  <footer>
-    <p class="footer-text">
+    <div class="footer-bottom">
       <span>©2026 por Levita Magnetics International Spa.</span>
-    </p>
-  </footer>
-
-</div>
+    </div>
+  </div>
+</footer>
 
 </body>
 </html>
